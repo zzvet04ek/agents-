@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "physical_files": 183,
+  "physical_files": 191,
   "agents": [
     {
       "id": "agent-b2dab1fa629771b9",
@@ -173,8 +173,8 @@
       "host_registration": "source-only; not auto-installed"
     },
     {
-      "id": "agent-a07ba6aa5dbc8c87",
-      "sha256": "a07ba6aa5dbc8c87a8a829ba0619810fba6dec37c240231739ff6da31e74288d",
+      "id": "agent-ac22eb3c47e5251d",
+      "sha256": "ac22eb3c47e5251d2052ec13489798c166b0c318c24ba851a62493a299598384",
       "kind": "agent_instructions",
       "name": "abstract_bilingual_agent",
       "description": "Writes and translates abstracts in English and the target language to journal format standards",
@@ -232,8 +232,8 @@
       "host_registration": "source-only; not auto-installed"
     },
     {
-      "id": "agent-c998ec3371487e42",
-      "sha256": "c998ec3371487e42f2aadc3f86bf919c528715fb8989de8255cd7e42b0a4881e",
+      "id": "agent-0c7e67af88937f8b",
+      "sha256": "0c7e67af88937f8b20440997c1fd80a10ccf3f8d0586d902291d07ee5edb3588",
       "kind": "agent_instructions",
       "name": "citation_compliance_agent",
       "description": "Verifies citations against the target journals format requirements and flags non-compliant entries",
@@ -941,6 +941,23 @@
       "host_registration": "source-only; not auto-installed"
     },
     {
+      "id": "agent-7c852363098050b4",
+      "sha256": "7c852363098050b4c21ce38459f46a5a042d15cfb7cb3a32b69e862e46186615",
+      "kind": "agent_instructions",
+      "name": "cs-cra-officer",
+      "description": "Use when a manufacturer, importer or open-source steward selling software, firmware or connected devices in the EU needs to act on the Cyber Resilience Act (Regulation 2024/2847) - an actively exploited vulnerability or severe incident to report under Article 14, a product portfolio to scope and classify (important class I/II, critical), a conformity route or support period to choose, an SBOM to check, or a CE-marking plan for 11 December 2027. Runs four deterministic scripts and cites the article behind every call.",
+      "tools": "",
+      "source_licenses": {
+        "claude-skills": "MIT"
+      },
+      "paths": [
+        "library/collections/claude-skills/ra-qm-team/cra-readiness/agents/cs-cra-officer.md"
+      ],
+      "owner_skills": [],
+      "referenced_by": [],
+      "host_registration": "source-only; not auto-installed"
+    },
+    {
       "id": "agent-24c94d30492bca05",
       "sha256": "24c94d30492bca05e7f70e84eab2560ff969b3bd2c9a1bdad65539e15aef02bd",
       "kind": "agent_instructions",
@@ -1043,6 +1060,40 @@
       "host_registration": "source-only; not auto-installed"
     },
     {
+      "id": "agent-c53b56892574cc5b",
+      "sha256": "c53b56892574cc5baf7b9c87100f912328eadeb76a809c38b3821ba30f4a708e",
+      "kind": "agent_instructions",
+      "name": "cs-device-software-lead",
+      "description": "Use when medical device or SaMD software needs its IEC 62304 safety class, a lifecycle gap check, a SOUP list or SBOM reviewed, a trace matrix checked before release, IEC 81001-5-1 security activities scoped, or the FDA Basic/Enhanced documentation level and 524B cyber-device duties decided. Runs four deterministic scripts and cites the clause behind every call.",
+      "tools": "",
+      "source_licenses": {
+        "claude-skills": "MIT"
+      },
+      "paths": [
+        "library/collections/claude-skills/ra-qm-team/medical-device-software/agents/cs-device-software-lead.md"
+      ],
+      "owner_skills": [],
+      "referenced_by": [],
+      "host_registration": "source-only; not auto-installed"
+    },
+    {
+      "id": "agent-0536807405fa5e47",
+      "sha256": "0536807405fa5e476c75b9f2ee2c76cde59c89c4d82bb92679c553e654f33f12",
+      "kind": "agent_instructions",
+      "name": "cs-dora-officer",
+      "description": "Use when an EU financial entity (bank, payment or e-money institution, investment firm, insurer, crypto-asset provider, fund manager) needs to act on DORA, Regulation 2022/2554 - an ICT incident to classify as major and report (initial 4h/24h, intermediate 72h, final one month), a register of information to submit, ICT provider contracts to check against Article 30, or a scope and simplified-framework question. Not for DORA DevOps metrics. Runs three deterministic scripts and cites the article behind every call.",
+      "tools": "",
+      "source_licenses": {
+        "claude-skills": "MIT"
+      },
+      "paths": [
+        "library/collections/claude-skills/ra-qm-team/dora-readiness/agents/cs-dora-officer.md"
+      ],
+      "owner_skills": [],
+      "referenced_by": [],
+      "host_registration": "source-only; not auto-installed"
+    },
+    {
       "id": "agent-6d3fa59edd60ced0",
       "sha256": "6d3fa59edd60ced0e33a9faebfcdc1cf9c09b0d2014c53296bb44845274f1d19",
       "kind": "agent_instructions",
@@ -1139,6 +1190,23 @@
       },
       "paths": [
         "library/collections/claude-skills/agents/finance/cs-financial-analyst.md"
+      ],
+      "owner_skills": [],
+      "referenced_by": [],
+      "host_registration": "source-only; not auto-installed"
+    },
+    {
+      "id": "agent-b7816df13b4a11fd",
+      "sha256": "b7816df13b4a11fd0bc99cd9dfd7338c7aa3fb3da3a2664352f92fb481f15f00",
+      "kind": "agent_instructions",
+      "name": "cs-finops-analyst",
+      "description": "Use when a cloud bill needs explaining or cutting - who owns untagged spend, whether Savings Plans, Reserved Instances or committed use discounts pay off, what caused a cost spike, or how cost per customer moves. Works from a FOCUS export through three deterministic scripts; never touches the cloud account.",
+      "tools": "",
+      "source_licenses": {
+        "claude-skills": "MIT"
+      },
+      "paths": [
+        "library/collections/claude-skills/engineering/cloud-finops/agents/cs-finops-analyst.md"
       ],
       "owner_skills": [],
       "referenced_by": [],
@@ -1553,6 +1621,40 @@
       "host_registration": "source-only; not auto-installed"
     },
     {
+      "id": "agent-bfa04f5b6df117dc",
+      "sha256": "bfa04f5b6df117dcab8bb0ac2a4da506a9a1b0880d3236c17b0c8037498209f6",
+      "kind": "agent_instructions",
+      "name": "cs-mobile-release",
+      "description": "Use before an iOS or Android build is submitted, after App Store Connect or Play Console rejects one, or while a staged or phased rollout is running. Checks privacy manifests and purpose strings, Play target API level and manifest rules, and gates each rollout step on crash and ANR counts, through three deterministic scripts.",
+      "tools": "",
+      "source_licenses": {
+        "claude-skills": "MIT"
+      },
+      "paths": [
+        "library/collections/claude-skills/engineering/mobile-release/agents/cs-mobile-release.md"
+      ],
+      "owner_skills": [],
+      "referenced_by": [],
+      "host_registration": "source-only; not auto-installed"
+    },
+    {
+      "id": "agent-f1c24094e71bfaed",
+      "sha256": "f1c24094e71bfaed3f4fe709b80e1b8415d2b1b7e8aace238ea2b165c4f128e3",
+      "kind": "agent_instructions",
+      "name": "cs-nis2-officer",
+      "description": "Use when an EU company needs to act on NIS2 (Directive 2022/2555) or the German NIS2UmsuCG - a significant incident to report (24h early warning, 72h notification), an essential-or-important classification, BSI or national registration, an Article 21 gap analysis for the board, or one incident that may also trigger DORA, CRA or GDPR reports. Runs four deterministic scripts and cites the article behind every call.",
+      "tools": "",
+      "source_licenses": {
+        "claude-skills": "MIT"
+      },
+      "paths": [
+        "library/collections/claude-skills/ra-qm-team/nis2-readiness/agents/cs-nis2-officer.md"
+      ],
+      "owner_skills": [],
+      "referenced_by": [],
+      "host_registration": "source-only; not auto-installed"
+    },
+    {
       "id": "agent-576f6e9a4be2e0cf",
       "sha256": "576f6e9a4be2e0cf85e2f53646766873431f53f835ac1f80654ba199604dcdbb",
       "kind": "agent_instructions",
@@ -1910,6 +2012,23 @@
       "host_registration": "source-only; not auto-installed"
     },
     {
+      "id": "agent-8f60234f60ee2276",
+      "sha256": "8f60234f60ee2276bb5c35683558fb3ab8f6dbd86ab96d511744e77e23d52151",
+      "kind": "agent_instructions",
+      "name": "cs-support-ops-lead",
+      "description": "Use when a support queue is missing SLAs, needs a staffing plan for phone, chat or email, or is drowning in repeat questions. Measures SLA attainment on the contract's clock, schedules agents per interval with Erlang C (headcount and hiring order stay with capacity-planner), and routes contact reasons to help-center articles, macros or product fixes, through three deterministic scripts over a ticket export.",
+      "tools": "",
+      "source_licenses": {
+        "claude-skills": "MIT"
+      },
+      "paths": [
+        "library/collections/claude-skills/business-growth/support-ops/agents/cs-support-ops-lead.md"
+      ],
+      "owner_skills": [],
+      "referenced_by": [],
+      "host_registration": "source-only; not auto-installed"
+    },
+    {
       "id": "agent-7b82524c3c659445",
       "sha256": "7b82524c3c6594454a10a9f769876ff276dae3e734aa81960af9fd8a789c1f9a",
       "kind": "agent_instructions",
@@ -1938,6 +2057,23 @@
       },
       "paths": [
         "library/collections/claude-skills/agents/product/cs-ux-researcher.md"
+      ],
+      "owner_skills": [],
+      "referenced_by": [],
+      "host_registration": "source-only; not auto-installed"
+    },
+    {
+      "id": "agent-6d2cc2b83bd4e3a7",
+      "sha256": "6d2cc2b83bd4e3a7a519fd0ad3733dd85fb662cff799e17e68d73e328a46d4ac",
+      "kind": "agent_instructions",
+      "name": "cs-video-director",
+      "description": "Use when someone wants a short video made - an explainer, teaser, product or release film, animated chart, kinetic-type piece or ad - from a brief, script, changelog or CSV. Runs the previz-to-final pipeline (brief gate, beat board, code animatic, optional AI shot upgrades, conform) and never spends generation credits without a per-shot quote and a yes.",
+      "tools": "Read, Write, Edit, Glob, Grep, Bash, Skill",
+      "source_licenses": {
+        "claude-skills": "MIT"
+      },
+      "paths": [
+        "library/collections/claude-skills/video/agents/cs-video-director.md"
       ],
       "owner_skills": [],
       "referenced_by": [],
@@ -2118,8 +2254,8 @@
       "host_registration": "source-only; not auto-installed"
     },
     {
-      "id": "agent-a3ddde4c1e26e9e8",
-      "sha256": "a3ddde4c1e26e9e8603f71e47b3afb0c83131e0428b84048c0c3e634f19e5b5c",
+      "id": "agent-3f39bad01d78a403",
+      "sha256": "3f39bad01d78a403da4318ed477acde13c3171ca61e96ee24c9404dade5ec1de",
       "kind": "agent_instructions",
       "name": "devils_advocate_reviewer_agent",
       "description": "Challenges core arguments and logical coherence as the devils advocate reviewer in the editorial panel",
@@ -2139,8 +2275,8 @@
       "host_registration": "source-only; not auto-installed"
     },
     {
-      "id": "agent-706a70fab08a37df",
-      "sha256": "706a70fab08a37dff52f6e097787cf8d5712fff02bcce87ac0a184109f478f55",
+      "id": "agent-5f09b9b348814370",
+      "sha256": "5f09b9b348814370c14185d6266622766ef36ab0942a14809c077771f5cbc932",
       "kind": "agent_instructions",
       "name": "domain_reviewer_agent",
       "description": "Peer Reviewer 2; assesses domain expertise, substantive accuracy, and field-specific adequacy",
@@ -2160,8 +2296,8 @@
       "host_registration": "source-only; not auto-installed"
     },
     {
-      "id": "agent-50b78a42cce70338",
-      "sha256": "50b78a42cce703385e2991cd42e6c9b32144f4605a316d2920c83dd65d8035bc",
+      "id": "agent-87ceeb6d11a49df0",
+      "sha256": "87ceeb6d11a49df00fe24642e6df984c97c017c7f70f734f2e95b6ef0c68dc1d",
       "kind": "agent_instructions",
       "name": "draft_writer_agent",
       "description": "Writes the full paper draft section by section from the structured outline and Paper Configuration Record",
@@ -2202,8 +2338,8 @@
       "host_registration": "source-only; not auto-installed"
     },
     {
-      "id": "agent-75209938bfcb77ae",
-      "sha256": "75209938bfcb77ae203435580f74cc539b522168312429606137b8c3557e3b6f",
+      "id": "agent-0c01d0cf49dbaf16",
+      "sha256": "0c01d0cf49dbaf16b18b73c605da6cc67935ba6c6f96b10401ab61a2fed975a4",
       "kind": "agent_instructions",
       "name": "editorial_synthesizer_agent",
       "description": "Synthesizes all reviewer reports into a unified editorial decision letter and revision roadmap",
@@ -2301,11 +2437,11 @@
       "host_registration": "source-only; not auto-installed"
     },
     {
-      "id": "agent-26dacdebdfdd7037",
-      "sha256": "26dacdebdfdd70373cf93167c7b02cca41306fe21f9a25a5d615f7aea61dadee",
+      "id": "agent-6e35978abd6faec0",
+      "sha256": "6e35978abd6faec092f5f4e0b82c57e4d1dc7197d4ba40d9ed770fccc8b478ec",
       "kind": "agent_instructions",
       "name": "field_analyst_agent",
-      "description": "Identifies the papers field and dynamically configures the reviewer teams identities and expertise",
+      "description": "Identifies the paper's field and dynamically configures the reviewer team's identities and expertise",
       "tools": "",
       "source_licenses": {
         "academic": "CC-BY-NC-4.0"
@@ -2322,8 +2458,8 @@
       "host_registration": "source-only; not auto-installed"
     },
     {
-      "id": "agent-f8a7ab7c017ed415",
-      "sha256": "f8a7ab7c017ed415eebe2eb0db63f02098649d0cf58fd2b41e7af50feb3e3405",
+      "id": "agent-8bd0314f4f7db85b",
+      "sha256": "8bd0314f4f7db85bca81794edafbae35572b4f63f81cbae87847a367bcee8648",
       "kind": "agent_instructions",
       "name": "formatter_agent",
       "description": "Formats the final manuscript output to target journal style requirements",
@@ -2683,8 +2819,8 @@
       "host_registration": "source-only; not auto-installed"
     },
     {
-      "id": "agent-b10b2caafcb63404",
-      "sha256": "b10b2caafcb634047a41f65d85f7399ebebedb53573e32649f6bc98422632779",
+      "id": "agent-b94ce634db01e434",
+      "sha256": "b94ce634db01e434d7bcd01462fb97fb25a169792b9287f0fa0137675948e2a5",
       "kind": "agent_instructions",
       "name": "peer_reviewer_agent",
       "description": "Simulates peer review to identify weaknesses and suggest improvements before submission",
@@ -2725,8 +2861,8 @@
       "host_registration": "source-only; not auto-installed"
     },
     {
-      "id": "agent-8f7126803e8da083",
-      "sha256": "8f7126803e8da0834d34ae7be3de2261d4fdab26ab930ade45a94ffb8c067320",
+      "id": "agent-856590701c76b123",
+      "sha256": "856590701c76b12347d0709d713d6f1a281841dfa26ad9a9e8f8ba0232b56d87",
       "kind": "agent_instructions",
       "name": "pipeline_orchestrator_agent",
       "description": "Orchestrates the full multi-skill academic research pipeline and manages agent handoffs across phases",
@@ -2874,11 +3010,11 @@
       "host_registration": "source-only; not auto-installed"
     },
     {
-      "id": "agent-d833e953034db451",
-      "sha256": "d833e953034db451c5f1ad353c5a9a8e49121a463afb33979885bf8f54f330ae",
+      "id": "agent-b756343ed02628ca",
+      "sha256": "b756343ed02628ca46efc738adcecf3150acb2a5a70b73f6cff69cf90b9b76f5",
       "kind": "agent_instructions",
       "name": "revision_coach_agent",
-      "description": "Parses reviewer or real-committee comments into source-accounted plans and response skeletons",
+      "description": "Parses reviewer or research-ethics-review comments into source-accounted plans and response skeletons",
       "tools": "",
       "source_licenses": {
         "academic": "CC-BY-NC-4.0"
@@ -3012,8 +3148,8 @@
       "host_registration": "source-only; not auto-installed"
     },
     {
-      "id": "agent-52c3550a986880bb",
-      "sha256": "52c3550a986880bb2fbd1dacd1b25ceb837803cf0750781c3b4cff3dc9ca7f9a",
+      "id": "agent-730285acf03bc203",
+      "sha256": "730285acf03bc203505d53fed8a8b6b882193a269f369159beac2da41196d4ef",
       "kind": "agent_instructions",
       "name": "source_verification_agent",
       "description": "Grades evidence, detects predatory publications, and fact-checks claims entering the research pipeline",
@@ -3129,8 +3265,8 @@
       "host_registration": "source-only; not auto-installed"
     },
     {
-      "id": "agent-7aa38e981e9a34ea",
-      "sha256": "7aa38e981e9a34ea167a4f1739a2e7d0f09f2eb487c1c67e3c01882b6479595e",
+      "id": "agent-356b458df74f1a31",
+      "sha256": "356b458df74f1a317e330fa2efec264b694fc04db25dfa2506621758d562076c",
       "kind": "agent_instructions",
       "name": "timeline_extraction_agent",
       "description": "Extracts per-source temporal facts and citation provenance into Phase 2 sidecar artifacts; activated in Phase 2 (Investigation)",
