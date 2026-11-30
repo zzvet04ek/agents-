@@ -2,28 +2,28 @@
   "ecc": {
     "repo": "https://github.com/affaan-m/ECC",
     "ref": null,
-    "commit": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+    "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
     "license": "MIT",
     "config_sha256": "e7dcb1f19fc8e14ae52909fa42d48100a091a5f1bff557ac60cfac6c12ac6719"
   },
   "claude-skills": {
     "repo": "https://github.com/alirezarezvani/claude-skills",
     "ref": null,
-    "commit": "91a1ddaab1ae8fe95b8ecd3e98419458db86a992",
+    "commit": "b0f2dfc1c27038155a910f7bc045d68b6e583a93",
     "license": "MIT",
     "config_sha256": "ccf8f720836831475a3d3683057946a383509480d2a86cd3fa0631949704cbea"
   },
   "marketing": {
     "repo": "https://github.com/coreyhaines31/marketingskills",
     "ref": null,
-    "commit": "9d6d7ce8d18eb155dc2f9762435f097e60cdad7c",
+    "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
     "license": "MIT",
     "config_sha256": "5e5f3d6588d500d093f702500f8f46333932654b5457339030461eb368f36176"
   },
   "pm-skills": {
     "repo": "https://github.com/deanpeters/Product-Manager-Skills",
     "ref": null,
-    "commit": "cfcb697f14b8891d8b3ec43c16c3547df3e70e13",
+    "commit": "476ae12917b8e77609eb956bcc2203a4e4ec857d",
     "license": "CC-BY-NC-SA-4.0",
     "config_sha256": "5eb7bace043796e3c17cbd22f61578e6f340f81bfe0dcfee50969364a8305567"
   },
@@ -44,14 +44,14 @@
   "academic": {
     "repo": "https://github.com/Imbad0202/academic-research-skills",
     "ref": null,
-    "commit": "06a2e6bd9743b68bb0ef2c5d161cf70abc00323e",
+    "commit": "4dbab7671724de50341a6daa2d3a789267ae660b",
     "license": "CC-BY-NC-4.0",
     "config_sha256": "c8fc75df575da34ff1c8ce71d6f6823789b075a18ae21f81c310869ebdceb516"
   },
   "scientific": {
     "repo": "https://github.com/K-Dense-AI/scientific-agent-skills",
     "ref": null,
-    "commit": "2d2065fb4520fa3f3f2bcf61cff26ec8b7eba4b5",
+    "commit": "4c84072e38c381581b8217a314211d24cc20a4d3",
     "license": "MIT",
     "config_sha256": "d0f0ce5c6a5b097350434534deb76d30ec82fbf73c0a1eb75483db0af5258a71"
   },

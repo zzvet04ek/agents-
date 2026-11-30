@@ -2,7 +2,7 @@
 
 Генерируется `library/tools/library.py index` из `library/ru/`. Правьте описания в `library/ru/skills/*.yaml`, не здесь.
 
-Описано навыков: **1056** из 1056.
+Описано навыков: **1055** из 1104. Без описания: 49 (см. конец файла).
 
 Для каждого навыка: суть, ключевые навыки, решаемые задачи и с чем сочетать. Идентификатор `коллекция/имя` можно назвать Claude напрямую: «возьми навык marketing/copywriting».
 
@@ -17,7 +17,7 @@
 | [Безопасность](#cat-security) | 26 |
 | [DevOps, инфраструктура, деплой и мониторинг](#cat-devops) | 35 |
 | [Базы данных, данные и аналитика](#cat-data) | 37 |
-| [AI, LLM и агентные системы](#cat-ai-agents) | 98 |
+| [AI, LLM и агентные системы](#cat-ai-agents) | 97 |
 | [Архитектура, планирование и процесс разработки](#cat-eng-process) | 49 |
 | [Настройка Claude Code и экосистемы ECC](#cat-claude-setup) | 44 |
 | [Документация и управление знаниями](#cat-docs) | 20 |
@@ -1928,7 +1928,7 @@ Redis в продакшене.
 
 **Типовые связки.** agent-harness-construction (инструменты агента) → autonomous-agent-harness / continuous-agent-loop (цикл) → eval-harness / agent-eval (оценка) → cost-aware-llm-pipeline (стоимость) → agent-security-hardening (защита).
 
-Навыков в категории: 98.
+Навыков в категории: 97.
 
 ### `scientific/aeon`
 
@@ -2163,14 +2163,6 @@ Redis в продакшене.
 - **Задачи:** принять стратегическое решение по ИИ в компании.
 - **Сочетается с:** `claude-skills/caio-review`, `claude-skills/ai-act-readiness`
 
-### `ecc/claude-devfleet`
-
-Оркестрация параллельных кодовых агентов через Claude DevFleet в изолированных worktree.
-
-- **Ключевые навыки:** планирование проекта; запуск агентов; мониторинг прогресса; структурированные отчёты.
-- **Задачи:** распараллелить разработку между несколькими агентами.
-- **Сочетается с:** `ecc/dmux-workflows`, `ecc/team-agent-orchestration`, `ecc/blueprint`
-
 ### `pm-skills/context-engineering-advisor`
 
 Диагностика «напихивания» контекста против грамотной инженерии контекста.
@@ -2218,7 +2210,7 @@ Redis в продакшене.
 
 - **Ключевые навыки:** параллельная работа Claude Code, Codex, OpenCode; разделение задач по панелям.
 - **Задачи:** запустить несколько агентов одновременно и следить за ними.
-- **Сочетается с:** `ecc/claude-devfleet`, `ecc/team-agent-orchestration`, `ecc/terminal-ops`
+- **Сочетается с:** `ecc/team-agent-orchestration`, `ecc/terminal-ops`
 
 ### `ecc/dynamic-workflow-mode`
 
@@ -2466,7 +2458,7 @@ Redis в продакшене.
 
 - **Ключевые навыки:** матрица дорожек; пакетные чтения и проверки; изоляция записей по файлам и worktree.
 - **Задачи:** разбить большую задачу на параллельные потоки агентов.
-- **Сочетается с:** `ecc/team-agent-orchestration`, `ecc/claude-devfleet`, `ecc/blueprint`
+- **Сочетается с:** `ecc/team-agent-orchestration`, `ecc/blueprint`
 
 ### `ecc/prompt-caching-strategy`
 
@@ -2650,7 +2642,7 @@ Redis в продакшене.
 
 - **Ключевые навыки:** рабочие задачи с владельцами; канбан агентов; изоляция веток; гейты слияния.
 - **Задачи:** организовать работу нескольких агентов как команды.
-- **Сочетается с:** `ecc/claude-devfleet`, `ecc/team-builder`, `ecc/parallel-execution-optimizer`
+- **Сочетается с:** `ecc/team-builder`, `ecc/parallel-execution-optimizer`
 
 ### `ecc/team-builder`
 
@@ -2887,7 +2879,7 @@ Git-процессы — ветвление, соглашения коммито
 
 - **Ключевые навыки:** изолированные порты и окружения.
 - **Задачи:** запустить несколько агентов без конфликтов.
-- **Сочетается с:** `ecc/claude-devfleet`, `ecc/team-agent-orchestration`
+- **Сочетается с:** `ecc/team-agent-orchestration`
 
 ### `claude-skills/grill-me`
 
@@ -8976,3 +8968,57 @@ VPN-сервер WireGuard для доступа к домашней сети.
 - **Ключевые навыки:** ресурсы; жидкостные планы; офлайн-симуляция
 - **Задачи:** Составить протокол для поддерживаемых устройств с операторской проверкой перед физическим запуском.
 - **Сочетается с:** `scientific/opentrons-integration`
+
+---
+
+## Пока без русского описания
+
+- `claude-skills/cinematic-shot-prompting` — Use when creating camera movement, cinematic angles, or motion prompts for AI video generators like Runway Gen-3, Kling, and Luma.
+- `claude-skills/cloud-finops` — Use for any cloud cost question on AWS, Azure or Google Cloud - a bill that jumped or one service that spiked (NAT gateway, egress, storage…
+- `claude-skills/cra-readiness` — Use when a company that sells software, connected devices or firmware in the EU asks whether the Cyber Resilience Act (CRA, Regulation 2024…
+- `claude-skills/dora-readiness` — Use when a bank, payment or e-money institution, investment firm, insurer, crypto-asset service provider or fund manager in the EU faces DO…
+- `claude-skills/game-universe-studio` — Use when building a browser game prototype (Canvas, WebGL, Three.js, PixiJS, Babylon) and its character turnaround sheet, sprite set, proce…
+- `claude-skills/medical-device-software` — Use for any question about the software inside a medical device, SaMD or regulated health app - which IEC 62304 safety class (A/B/C) it is…
+- `claude-skills/mobile-release` — Use when shipping an iOS or Android app update to the App Store or Google Play - Apple or Google rejected or warned about a build (ITMS-910…
+- `claude-skills/monetize` — Use when someone asks how to earn more from their own experience: side income, side hustle, monetizing a skill, salary ceiling, career leve…
+- `claude-skills/nis2-readiness` — Use when a cyberattack, ransomware or outage hits a hospital, utility, transport, digital-infrastructure or other EU company and it must re…
+- `claude-skills/readme-polish` — Use when an existing README must be upgraded, audited, or made scannable: polish/美化/升级/优化/打磨 README, add badges, mermaid, callouts, or coll…
+- `claude-skills/source-audit` — Use before publishing a draft that cites links: verify that each claim is actually supported by the source it points to, link by link.
+- `claude-skills/support-ops` — Use for any customer support operations question - SLA attainment and breaches (first response, resolution, business hours, weekends, ticke…
+- `claude-skills/video-animatic` — Use when building an animation, motion graphic, kinetic type, animated chart from data, or animatic with code and rendering it to MP4 frame…
+- `claude-skills/video-beat-board` — Use whenever the user asks "will this voice-over fit in 30 seconds?", "is my reel script too long?", "what should I cut?", or wants a video…
+- `claude-skills/video-conform` — Use when finishing a video for delivery - mix voice-over and music, normalize loudness, add or burn in captions, and export a checked MP4 t…
+- `claude-skills/video-director` — Use whenever the user asks you to make, plan or produce a whole video - a launch teaser, promo, explainer, trailer, social clip or short fi…
+- `ecc/config-health` — Runtime configuration integrity monitoring for Claude Code.
+- `ecc/devfleet` — Orchestrate multi-agent coding tasks via Claude DevFleet — plan projects, dispatch parallel agents in isolated worktrees, monitor progress,…
+- `ecc/ecc-contribution-review` — Prepare an ECC skill contribution for review by organizing repository, install-surface, cross-harness, validation, security, and commit obs…
+- `ecc/godot-patterns` — Idiomatic Godot 4 GDScript patterns - static typing, scene and node design, signals, resources, autoloads, input, and lifecycle safety.
+- `ecc/godot-testing` — Testing Godot 4 GDScript projects - a zero-dependency headless check scene, gdUnit4 and GUT suites, scene-runner tests, signal assertions,…
+- `ecc/leanrea` — Reverse engineers shipped software with bounded local CLI inspection.
+- `ecc/platform-factory` — Build deterministic OCI images, SBOM/provenance evidence and hardened container or microVM runs from a compiled executable with the Platfor…
+- `ecc/rails-security` — Ruby on Rails security practices for Rails 7.1+ and 8.x apps.
+- `ecc/roundhouse-x402` — Discover x402-paid services and ERC-8004 agent identity via Roundhouse (open catalog, paid SQL, MCP server, rh-x402 CLI), and optionally se…
+- `ecc/scientific-db-openalex-database` — OpenAlex REST API workflows for cross-disciplinary literature search, DOI/PMID lookup, open-access links, citation counts, and reproducible…
+- `ecc/short-video-distribution` — Ship a finished vertical video to TikTok, YouTube Shorts, and Instagram Reels.
+- `ecc/terraform-patterns` — Terraform and OpenTofu infrastructure-as-code patterns for project layout, remote state, modules, variables, secrets, safe plan/apply workf…
+- `ecc/ui-canvas` — Preview a UI component mockup in a local browser canvas where the human directly edits it (move, resize, edit text, delete, restyle), switc…
+- `ecc/web-perimeter-owasp-2025-audit` — Passive, non-destructive web perimeter security auditing mapped to OWASP Top 10:2025 surface leads, CDN Unkeyed Header Web Cache Poisoning…
+- `ecc/yoruba-localization-testing` — Test Yoruba (yo) and English bilingual interfaces for tone marks, underdots, Unicode normalization, translation fallback, and accessibility.
+- `pm-skills/activation-design` — Define the moment a new customer first gets real value, then design the shortest path to it.
+- `pm-skills/assumption-mapping` — List the assumptions behind an idea and rank them by importance and evidence.
+- `pm-skills/backlog-refinement-advisor` — Get backlog items ready for planning: understood, small, testable.
+- `pm-skills/buying-journey-enablement` — Map how a buying group buys, then assign the enablement asset for each stage and role, for direct sales and partners.
+- `pm-skills/decision-rights-matrix` — Define who decides, who is consulted, and who is told for key product decisions, with one accountable person each.
+- `pm-skills/discovery-habits-advisor` — Set up a steady rhythm of customer contact that feeds decisions.
+- `pm-skills/launch-metrics` — Define launch success metrics, decision triggers, and 30/90/180-day reviews before launch.
+- `pm-skills/launch-plan` — Build a launch plan sized by tier: owners, dates, go/no-go criteria, and a readiness scorecard.
+- `pm-skills/message-house` — Build a message house: one roof message, three value pillars, sourced proof, a foundation, and role and channel variants.
+- `pm-skills/pm-role-charter` — Write a one-page charter for a PM role: what it owns, decides, influences, and is measured on.
+- `pm-skills/pm-skills-navigator` — Find the right PM skill for the situation on your desk.
+- `pm-skills/release-readiness` — Check a release is safe to ship: tests, rollout, monitoring, rollback, support.
+- `pm-skills/research-synthesis` — Turn raw interview notes and feedback into themes, insights, and opportunity statements.
+- `pm-skills/retention-diagnostic-advisor` — Find why customers leave or go quiet, then pick the fix that fits.
+- `pm-skills/sales-value-narrative` — Build a sales value narrative: why change, why now, why us, value by buying-group role, objections, and a do-not-say list.
+- `pm-skills/sprint-planning` — Plan a sprint around a goal, real capacity, and named risks.
+- `pm-skills/survey-design-advisor` — Decide whether a survey is the right tool, then shape it.
+- `pm-skills/usage-data-investigation` — Investigate what customers actually do from product analytics, with every claim labeled Fact, Inference, or Assumption.
