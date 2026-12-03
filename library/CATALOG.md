@@ -1,7 +1,7 @@
 # Каталог навыков
 
 Генерируется `library/tools/library.py` — не редактируйте вручную.
-Всего навыков: **1056**. Как пользоваться — см. `library/README.md`.
+Всего навыков: **1057**. Как пользоваться — см. `library/README.md`.
 
 | Коллекция | Навыков | Лицензия | Источник |
 |---|---|---|---|
@@ -14,7 +14,7 @@
 | [academic](#academic) | 5 | CC-BY-NC-4.0 ⚠️ некоммерч. | https://github.com/Imbad0202/academic-research-skills @ 06a2e6b |
 | [scientific](#scientific) | 177 | MIT | https://github.com/K-Dense-AI/scientific-agent-skills @ 2d2065f |
 | [resume-skills](#resume-skills) | 22 | MIT | https://github.com/Paramchoudhary/ResumeSkills @ 74ae19e |
-| [my](#my) | 1 | свои | — |
+| [my](#my) | 2 | свои | — |
 
 ### Лицензионные исключения
 
@@ -1186,4 +1186,5 @@
 ## Мои навыки
 `my`
 
+- **openjarvis** — Работа с OpenJarvis: локальные ИИ-агенты, проверка установки и конфигурации, импорт навыков, различия SKILL.md и TOML-конвейеров, диагности…
 - **skill-sufficiency** — Проверка достаточности навыков и полноты ответа.
