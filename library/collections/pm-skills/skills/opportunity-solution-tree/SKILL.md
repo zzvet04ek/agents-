@@ -87,6 +87,8 @@ Opportunity  Opportunity  Opportunity (3)
 
 Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the default interaction protocol for this skill.
 
+**Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
+
 It defines:
 - session heads-up + entry mode (Guided, Context dump, Best guess)
 - one-question turns with plain-language prompts
@@ -353,6 +355,22 @@ After completing the flow, the agent outputs:
 
 **Ready to build the experiment? Let me know if you'd like to refine the hypothesis or explore alternative solutions.**
 ```
+
+### The Visual: Your Tree as a Page
+
+A tree is a picture; a list of opportunities isn't. **By default, also produce the tree as a page:**
+copy `assets/ost-visual.html`, fill it from the output above (instructions are in the file's
+opening comment), and save it named after the tree. The desired outcome sits on top, opportunities
+branch under it, solutions under each, and the chosen solution is marked with its experiment
+underneath. Evidence labels show which opportunities rest on facts and which on assumptions.
+A worked example is `examples/ost-visual-dispatch.html`.
+
+- **Rules:** everything inline (no scripts, no web fonts, no network), so it opens anywhere,
+  offline, and prints landscape. The markdown stays the source; the page is a view of it
+- **When it can't be written** (no files or artifacts in this environment): give the markdown, and
+  say the visual can be made later by pasting it back
+
+Skip the visual only if the person says no.
 
 ---
 
